@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 require_relative 'timed_text'
 require_relative 'timed_text_extraction'
+require_relative 'open_captions'
 
 module DcpInspect
   module Inspection
